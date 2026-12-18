@@ -44,7 +44,7 @@
     "lexical": "0.36.2",
     "lucide-react": "1.16.0",
     "motion": "12.40.0",
-    "next": "16.2.6",
+    "next": "16.4.5",
     "openai": "6.38.0",
     "posthog-js": "1.374.2",
     "react": "18.3.1",
@@ -62,7 +62,7 @@
     "postcss": "8.5.15",
     "tailwindcss": "4.3.0",
     "typescript": "5.9.3",
-    "vitest": "4.1.6"
+    "vitest": "4.1.11"
   },
   "engines": {
     "node": "~24"
